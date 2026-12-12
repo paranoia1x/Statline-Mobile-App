@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "generatedAt": "2026-12-12T14:55:45.221Z",
+ "sports": [
+  {
+   "sport": "nba",
+   "file": "nba.json",
+   "bytes": 1187826,
+   "games": 2462,
+   "finals": 1587,
+   "players": 529
+  },
+  {
+   "sport": "nfl",
+   "file": "nfl.json",
+   "bytes": 1356168,
+   "games": 544,
+   "finals": 466,
+   "players": 851
+  },
+  {
+   "sport": "mlb",
+   "file": "mlb.json",
+   "bytes": 1691566,
+   "games": 4860,
+   "finals": 2430,
+   "players": 816
+  },
+  {
+   "sport": "nhl",
+   "file": "nhl.json",
+   "bytes": 1607608,
+   "games": 2656,
+   "finals": 1825,
+   "players": 858
+  },
+  {
+   "sport": "soccer",
+   "file": "soccer.json",
+   "bytes": 477401,
+   "games": 432,
+   "finals": 412,
+   "players": 614
+  }
+ ],
+ "files": {
+  "model": "model.json",
+  "plays": "plays.json",
+  "fantasy": "fantasy.json"
+ }
+}
